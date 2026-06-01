@@ -1,0 +1,16 @@
+C:\Users\Lenovo\source\repos\OtelOtomasyon\bin\Debug\OtelOtomasyon.exe
+C:\Users\Lenovo\source\repos\OtelOtomasyon\bin\Debug\EntityFramework.dll
+C:\Users\Lenovo\source\repos\OtelOtomasyon\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Lenovo\source\repos\OtelOtomasyon\bin\Debug\OtelOtomasyon.exe.config
+C:\Users\Lenovo\source\repos\OtelOtomasyon\bin\Debug\EntityFramework.xml
+C:\Users\Lenovo\source\repos\OtelOtomasyon\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Lenovo\source\repos\OtelOtomasyon\obj\Debug\OtelOtomasyon.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\OtelOtomasyon\obj\Debug\OtelOtomasyon.Form1.resources
+C:\Users\Lenovo\source\repos\OtelOtomasyon\obj\Debug\OtelOtomasyon.Properties.Resources.resources
+C:\Users\Lenovo\source\repos\OtelOtomasyon\obj\Debug\OtelOtomasyon.RezervasyonForm.resources
+C:\Users\Lenovo\source\repos\OtelOtomasyon\obj\Debug\OtelOtomasyon.csproj.GenerateResource.cache
+C:\Users\Lenovo\source\repos\OtelOtomasyon\obj\Debug\OtelOtomasyon.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\OtelOtomasyon\obj\Debug\OtelOtom.C569005B.Up2Date
+C:\Users\Lenovo\source\repos\OtelOtomasyon\obj\Debug\OtelOtomasyon.exe
+C:\Users\Lenovo\source\repos\OtelOtomasyon\obj\Debug\OtelOtomasyon.pdb
+C:\Users\Lenovo\source\repos\OtelOtomasyon\bin\Debug\OtelOtomasyon.pdb
